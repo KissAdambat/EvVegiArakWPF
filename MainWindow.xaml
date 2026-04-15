@@ -1,0 +1,27 @@
+﻿<Window x:Class="EvVegiArakWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EvVegiArakWPF"
+        mc:Ignorable="d"
+        Title="2024-es árak alakulása" Height="450" Width="800">
+    <Grid>
+        <DataGrid x:Name="arakdg" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,130,0" SelectionChanged="arakdg_SelectionChanged"/>
+        <Label Content="Kód:" HorizontalAlignment="Left" Margin="670,10,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="kodtxt" HorizontalAlignment="Left" Margin="670,40,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" PreviewTextInput="CsakSzam_PreviewTextInput" DataObject.Pasting="CsakSzam_Paste"/>
+        <Label Content="Név:" HorizontalAlignment="Left" Margin="670,63,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="nametxt" HorizontalAlignment="Left" Margin="670,94,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130"/>
+        <Label Content="Szeptember:" HorizontalAlignment="Left" Margin="670,117,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="szeptembertxt" HorizontalAlignment="Left" Margin="670,148,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" PreviewTextInput="CsakSzam_PreviewTextInput" DataObject.Pasting="CsakSzam_Paste"/>
+        <Label Content="Október:" HorizontalAlignment="Left" Margin="670,171,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="oktobertxt" HorizontalAlignment="Left" Margin="670,202,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" PreviewTextInput="CsakSzam_PreviewTextInput" DataObject.Pasting="CsakSzam_Paste"/>
+        <Label Content="November:" HorizontalAlignment="Left" Margin="670,225,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="novembertxt" HorizontalAlignment="Left" Margin="670,256,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" PreviewTextInput="CsakSzam_PreviewTextInput" DataObject.Pasting="CsakSzam_Paste"/>
+        <Label Content="December:" HorizontalAlignment="Left" Margin="670,279,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="decembertxt" HorizontalAlignment="Left" Margin="670,310,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" PreviewTextInput="CsakSzam_PreviewTextInput" DataObject.Pasting="CsakSzam_Paste"/>
+        <Button x:Name="felvitbtn" Content="Felvitel" HorizontalAlignment="Left" Margin="714,349,0,0" VerticalAlignment="Top" Click="felvitbtn_Click"/>
+        <Button x:Name="torlesbtn" Content="Törlés" HorizontalAlignment="Left" Margin="670,392,0,0" VerticalAlignment="Top" Width="130" IsEnabled="False" Click="torlesbtn_Click"/>
+
+    </Grid>
+</Window>
